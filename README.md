@@ -1,9 +1,10 @@
-<!-- <h1 align="center"> 🌟 AlphaCast: An Agentic Human Wisdom–LLM Intelligence 
+<!-- <h1 align="center"> 🌟 AlphaCast: An Agentic Human Wisdom–LLM Intelligence  -->
 
-Co-Reasoning Framework for Cognitive Time Series Forecasting. </h1> -->
+<!-- Co-Reasoning Framework for Cognitive Time Series Forecasting. </h1> -->
+
 
 <p align="center"><img src="./assets/logo.png" width="900px" alt="RICO Framework" /></p>
-
+<p align="center"><strong>🎉 AlphaCast has been published at CIKM 2026!</strong></p>
 
 ## 🧠 Overview
 
@@ -73,4 +74,18 @@ AlphaCast consistently achieves the best performance across most datasets, demon
 ## 🥰 Acknowledgements
 
 We would like to express our sincere appreciation to the creators of [Pydantic AI](https://ai.pydantic.dev/) and [thuml/TimeSeriesLibrary](https://github.com/thuml/Time-Series-Library) for providing such a robust framework, which has been integral to the success of our project. Additionally, we are deeply thankful for the insightful feedback and contributions from the collaborators of this work, including Xiaohan Zhang, Tian Gao, Bokai Pan, Ze Guo, Yaguo Liu, Xiaoyu Tao, and Jiahao Wang. It is their dedicated efforts and invaluable contributions that have made this work possible.
+
+## 📚 Citation
+
+If you find AlphaCast useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{zhang2026alphacast,
+  title={AlphaCast: A human wisdom-LLM intelligence co-reasoning framework for time series forecasting},
+  author={Zhang, Xiaohan and Gao, Tian and Cheng, Mingyue and Pan, Bokai and Guo, Ze and Liu, Yaguo and Tao, Xiaoyu and Liu, Qi},
+  booktitle={Proceedings of the 35th ACM International Conference on Information and Knowledge Management},
+  pages={6322--6333},
+  year={2026}
+}
+```
 
